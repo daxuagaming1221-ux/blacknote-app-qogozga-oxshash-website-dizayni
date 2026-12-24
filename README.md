@@ -1,1 +1,0 @@
-# blacknote-app-qogozga-oxshash-website-dizayni
